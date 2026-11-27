@@ -378,7 +378,11 @@ const serviceLinks: Record<string, () => string> = {
         </div>
     </section>
 
-    <FaqAccordion :faqs="faqs" />
+    <FaqAccordion
+        :faqs="faqs"
+        title="Frequently asked questions"
+        subtitle="Everything you need to know about our granite kitchen tops, tombstones, fabrication, installation and ordering from abroad."
+    />
 
     <!-- Latest posts -->
     <section
