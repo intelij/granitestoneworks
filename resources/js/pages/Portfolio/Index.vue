@@ -40,7 +40,7 @@ const lightboxAlt = ref('');
     <PageHero
         eyebrow="Portfolio"
         title="Our work &amp; design inspiration"
-        subtitle="Granite kitchen tops, tombstones, memorials and custom stonework. Some images are design inspiration — actual stone availability and final appearance may vary."
+        subtitle="Granite kitchen tops, tombstones, memorials and custom stonework. Some images are design inspiration. Actual stone availability and final appearance may vary."
         image="/images/portfolio/kitchen-white-granite-1600.webp"
     />
 

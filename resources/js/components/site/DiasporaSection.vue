@@ -42,7 +42,7 @@ const steps = [
                     <p class="mt-5 text-base leading-relaxed text-ivory/70">
                         From kitchen renovations to meaningful memorials,
                         Granitestoneworks helps Zimbabweans at home and abroad
-                        bring their stonework projects to life in Zimbabwe — for
+                        bring their stonework projects to life in Zimbabwe, for
                         parents, grandparents, family homes and resting places.
                     </p>
                     <p class="mt-4 text-base leading-relaxed text-ivory/70">

@@ -24,7 +24,7 @@ class StoneController extends Controller
         return Inertia::render('Stones/Index', [
             'seo' => [
                 'title' => 'Stone Collection | '.config('site.name'),
-                'description' => 'Explore granite and natural stone options — black, white, grey, cream, brown and veined stones for kitchen tops, countertops and memorials in Zimbabwe.',
+                'description' => 'Explore granite and natural stone options including black, white, grey, cream, brown and veined stones for kitchen tops, countertops and memorials in Zimbabwe.',
                 'canonical' => route('stones.index'),
             ],
             'jsonLd' => [StructuredData::breadcrumbs([

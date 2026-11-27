@@ -58,7 +58,7 @@ const year = new Date().getFullYear();
                     </p>
                 </div>
 
-                <nav aria-label="Footer — Explore">
+                <nav aria-label="Footer: Explore">
                     <h3
                         class="text-xs font-semibold tracking-[0.18em] text-bronze-300 uppercase"
                     >
@@ -110,7 +110,7 @@ const year = new Date().getFullYear();
                     </ul>
                 </nav>
 
-                <nav aria-label="Footer — Services">
+                <nav aria-label="Footer: Services">
                     <h3
                         class="text-xs font-semibold tracking-[0.18em] text-bronze-300 uppercase"
                     >
@@ -218,7 +218,7 @@ const year = new Date().getFullYear();
                                 class="mt-0.5 h-4 w-4 shrink-0 text-bronze-400"
                             />
                             <span
-                                >Zimbabwe — Harare, Bulawayo and
+                                >Zimbabwe: Harare, Bulawayo and
                                 nationwide</span
                             >
                         </li>

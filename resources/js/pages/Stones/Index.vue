@@ -89,7 +89,7 @@ const select = (colour: string | null) => {
 
             <p class="mt-10 text-center text-xs leading-relaxed text-ink-500">
                 Available options may vary. Contact us to confirm current
-                availability — natural stone varies from slab to slab, and
+                availability, as natural stone varies from slab to slab and
                 photographs are indicative only.
             </p>
         </div>

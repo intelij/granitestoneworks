@@ -118,7 +118,7 @@ const error = 'mt-1.5 text-xs text-red-700';
     <PageHero
         eyebrow="Request a quote"
         title="Request a quote from anywhere in the world."
-        subtitle="Tell us about your project — we'll review your requirements and prepare a quotation. No obligation."
+        subtitle="Tell us about your project and we'll review your requirements and prepare a quotation. No obligation."
     />
 
     <section class="bg-paper">
@@ -476,7 +476,7 @@ const error = 'mt-1.5 text-xs text-red-700';
                         v-model="form.message"
                         :class="input"
                         rows="4"
-                        placeholder="Tell us about your project — measurements, ideas, timelines…"
+                        placeholder="Tell us about your project: measurements, ideas, timelines…"
                     />
                     <p v-if="form.errors.message" :class="error">
                         {{ form.errors.message }}
@@ -495,7 +495,7 @@ const error = 'mt-1.5 text-xs text-red-700';
                             class="h-4 w-4 text-bronze-600"
                             aria-hidden="true"
                         />
-                        Attach photos, plans or drawings — up to 5 files (JPG,
+                        Attach photos, plans or drawings, up to 5 files (JPG,
                         PNG, WEBP, HEIC, PDF; max 10 MB each)
                     </label>
                     <input

@@ -28,7 +28,7 @@ const { trackEvent } = useAnalytics();
     <PageHero
         eyebrow="Contact us"
         title="Let's talk about your project."
-        subtitle="WhatsApp, email or send us a quote request — wherever you are in the world."
+        subtitle="WhatsApp, email or send us a quote request, wherever you are in the world."
     />
 
     <section class="bg-paper">
@@ -62,7 +62,7 @@ const { trackEvent } = useAnalytics();
                                     >WhatsApp</span
                                 >
                                 <span class="mt-1 block text-sm text-ink-600">
-                                    The quickest way to reach us — send a
+                                    The quickest way to reach us. Send a
                                     message anytime.
                                 </span>
                             </span>
@@ -163,9 +163,9 @@ const { trackEvent } = useAnalytics();
                         Request a quotation
                     </h2>
                     <p class="mt-3 text-sm leading-relaxed text-ink-600">
-                        The fastest way to get a price is our quote request form
-                        — tell us about your project and attach photos or plans
-                        if you have them.
+                        The fastest way to get a price is our quote request
+                        form. Tell us about your project and attach photos or
+                        plans if you have them.
                     </p>
                     <Link
                         :href="quoteCreate().url"

@@ -30,7 +30,7 @@ const serviceLinks: Record<string, () => string> = {
     <PageHero
         eyebrow="Our services"
         title="Stone fabrication &amp; installation services"
-        subtitle="Granite kitchen tops, countertops, vanities, tombstones, memorials and custom stonework — fabricated and installed across Zimbabwe."
+        subtitle="Granite kitchen tops, countertops, vanities, tombstones, memorials and custom stonework, fabricated and installed across Zimbabwe."
         image="/images/portfolio/kitchen-grey-pendants-1600.webp"
     />
 
@@ -86,7 +86,7 @@ const serviceLinks: Record<string, () => string> = {
     <ProcessSteps
         :steps="process"
         dark
-        subtitle="From first enquiry to final installation — a clear process for customers in Zimbabwe and abroad."
+        subtitle="From first enquiry to final installation, a clear process for customers in Zimbabwe and abroad."
     />
 
     <CtaBand />

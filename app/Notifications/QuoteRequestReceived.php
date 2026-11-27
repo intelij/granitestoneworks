@@ -32,7 +32,7 @@ class QuoteRequestReceived extends Notification implements ShouldQueue
         $quote = $this->quoteRequest;
 
         $mail = (new MailMessage)
-            ->subject('New quote request — '.$quote->service.' ('.$quote->country.')')
+            ->subject('New quote request: '.$quote->service.' ('.$quote->country.')')
             ->greeting('New quote request received')
             ->line('**Name:** '.$quote->name)
             ->line('**WhatsApp:** '.$quote->whatsapp)
@@ -69,7 +69,7 @@ class QuoteRequestReceived extends Notification implements ShouldQueue
         }
 
         if (! empty($quote->attachments)) {
-            $mail->line('**Attachments:** '.count($quote->attachments).' file(s) — view in the admin dashboard.');
+            $mail->line('**Attachments:** '.count($quote->attachments).' file(s). View them in the admin dashboard.');
         }
 
         return $mail;

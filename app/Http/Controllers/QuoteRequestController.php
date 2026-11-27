@@ -21,7 +21,7 @@ class QuoteRequestController extends Controller
         return Inertia::render('Quote/Create', [
             'seo' => [
                 'title' => 'Request a Quote | '.config('site.name'),
-                'description' => 'Request a quote for granite kitchen tops, countertops, tombstones and memorials in Zimbabwe — from anywhere in the world.',
+                'description' => 'Request a quote for granite kitchen tops, countertops, tombstones and memorials in Zimbabwe, from anywhere in the world.',
                 'canonical' => route('quote.create'),
             ],
             'jsonLd' => [StructuredData::breadcrumbs([
@@ -42,7 +42,7 @@ class QuoteRequestController extends Controller
     {
         // Silently accept bot submissions that trip the honeypot.
         if ($request->isBot()) {
-            return back()->with('success', 'Thank you — your quote request has been received. We will be in touch soon.');
+            return back()->with('success', 'Thank you. Your quote request has been received. We will be in touch soon.');
         }
 
         $validated = $request->safe()->only([
@@ -76,6 +76,6 @@ class QuoteRequestController extends Controller
 
         return redirect()
             ->route('quote.create')
-            ->with('success', 'Thank you, '.$quote->name.' — your quote request has been received. We will be in touch soon.');
+            ->with('success', 'Thank you, '.$quote->name.'. Your quote request has been received. We will be in touch soon.');
     }
 }

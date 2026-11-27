@@ -31,7 +31,7 @@ const isPrivacy = computed(() => props.document === 'privacy');
                 <h2>1. Information we collect</h2>
                 <p>
                     When you contact us or submit a quote request, we collect
-                    the information you provide — such as your name, WhatsApp
+                    the information you provide, such as your name, WhatsApp
                     number, email address, country, city and details about your
                     project, including any photos or plans you upload.
                 </p>
@@ -39,7 +39,7 @@ const isPrivacy = computed(() => props.document === 'privacy');
                 <p>
                     We use your information to respond to your enquiry, prepare
                     quotations, discuss designs, coordinate fabrication and
-                    installation, and keep you updated on your project —
+                    installation, and keep you updated on your project,
                     including sending completion photographs where requested.
                 </p>
                 <h2>3. Sharing your information</h2>
@@ -71,7 +71,7 @@ const isPrivacy = computed(() => props.document === 'privacy');
                     We may update this policy from time to time. The latest
                     version will always be published on this page.
                 </p>
-                <p><em>Last updated: [DATE — to be supplied].</em></p>
+                <p><em>Last updated: [DATE TO BE SUPPLIED].</em></p>
             </div>
 
             <div v-else class="prose-stone">
@@ -103,8 +103,8 @@ const isPrivacy = computed(() => props.document === 'privacy');
                 </p>
                 <h2>5. Intellectual property</h2>
                 <p>
-                    Content on this website — including text, design and
-                    branding — belongs to Granitestoneworks unless otherwise
+                    Content on this website, including text, design and
+                    branding, belongs to Granitestoneworks unless otherwise
                     indicated. Some photographs are used under free-stock
                     licences as design inspiration.
                 </p>
@@ -119,7 +119,7 @@ const isPrivacy = computed(() => props.document === 'privacy');
                     Questions about these terms can be directed through the
                     contact details on this website.
                 </p>
-                <p><em>Last updated: [DATE — to be supplied].</em></p>
+                <p><em>Last updated: [DATE TO BE SUPPLIED].</em></p>
             </div>
         </div>
     </section>

@@ -14,11 +14,11 @@ defineProps<{
 const values = [
     {
         title: 'Craftsmanship first',
-        detail: 'Every slab is measured, cut, edged and polished with attention to detail — because stone should outlast trends.',
+        detail: 'Every slab is measured, cut, edged and polished with attention to detail, because stone should outlast trends.',
     },
     {
         title: 'Respectful service',
-        detail: 'From a kitchen renovation to a family memorial, we treat every project — and every customer — with care and respect.',
+        detail: 'From a kitchen renovation to a family memorial, we treat every project and every customer with care and respect.',
     },
     {
         title: 'Zimbabwean roots',
@@ -26,7 +26,7 @@ const values = [
     },
     {
         title: 'Clear communication',
-        detail: 'Straightforward quotations, honest advice and regular updates — including for customers coordinating from overseas.',
+        detail: 'Straightforward quotations, honest advice and regular updates, including for customers coordinating from overseas.',
     },
 ];
 
@@ -71,7 +71,7 @@ const commitments = [
                         where it will stand.
                     </p>
                     <p>
-                        We serve customers across Zimbabwe — and Zimbabweans
+                        We serve customers across Zimbabwe, and Zimbabweans
                         living abroad who need a trusted team on the ground to
                         complete work for parents, grandparents, family homes
                         and memorials.
@@ -129,6 +129,6 @@ const commitments = [
 
     <CtaBand
         title="Let's discuss your stonework project"
-        subtitle="Kitchen tops, countertops, memorials and custom stonework — request a quote and we'll take it from there."
+        subtitle="Kitchen tops, countertops, memorials and custom stonework. Request a quote and we'll take it from there."
     />
 </template>

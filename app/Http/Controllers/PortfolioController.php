@@ -28,7 +28,7 @@ class PortfolioController extends Controller
         return Inertia::render('Portfolio/Index', [
             'seo' => [
                 'title' => 'Our Portfolio | '.config('site.name'),
-                'description' => 'Browse granite kitchen tops, countertops, tombstones, memorials and custom stonework — design inspiration and example designs from Granitestoneworks, Zimbabwe.',
+                'description' => 'Browse granite kitchen tops, countertops, tombstones, memorials and custom stonework, including design inspiration and example designs from Granitestoneworks, Zimbabwe.',
                 'canonical' => route('portfolio.index'),
             ],
             'jsonLd' => [StructuredData::breadcrumbs([

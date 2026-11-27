@@ -15,7 +15,7 @@ withDefaults(
         eyebrow: 'Get started',
         title: 'Ready to discuss your project?',
         subtitle:
-            'Tell us what you have in mind — we will review your requirements and prepare a quotation.',
+            'Tell us what you have in mind and we will review your requirements and prepare a quotation.',
         whatsappContext: 'general',
     },
 );

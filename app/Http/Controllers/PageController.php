@@ -58,7 +58,7 @@ class PageController extends Controller
         return Inertia::render('Services', [
             'seo' => [
                 'title' => 'Our Services | '.config('site.name'),
-                'description' => 'Granite kitchen tops, countertops, islands, vanities, tombstones, memorials and custom stonework — fabricated and installed in Zimbabwe.',
+                'description' => 'Granite kitchen tops, countertops, islands, vanities, tombstones, memorials and custom stonework, fabricated and installed in Zimbabwe.',
                 'canonical' => route('services'),
             ],
             'jsonLd' => [StructuredData::breadcrumbs([
@@ -75,7 +75,7 @@ class PageController extends Controller
         return Inertia::render('KitchenTops', [
             'seo' => [
                 'title' => 'Granite Kitchen Tops & Countertops in Zimbabwe | '.config('site.name'),
-                'description' => 'Premium granite kitchen tops, countertops, islands and waterfall edges in Zimbabwe. Precise measurement, expert fabrication and careful installation — request a quote today.',
+                'description' => 'Premium granite kitchen tops, countertops, islands and waterfall edges in Zimbabwe. Precise measurement, expert fabrication and careful installation. Request a quote today.',
                 'canonical' => route('kitchens'),
                 'ogImage' => url('/images/portfolio/kitchen-waterfall-island-1600.webp'),
             ],
@@ -110,7 +110,7 @@ class PageController extends Controller
         return Inertia::render('Tombstones', [
             'seo' => [
                 'title' => 'Tombstones & Memorials in Zimbabwe | '.config('site.name'),
-                'description' => 'Dignified granite tombstones, headstones and family memorials crafted in Zimbabwe. Custom designs, engraving and portrait etching — serving families at home and abroad.',
+                'description' => 'Dignified granite tombstones, headstones and family memorials crafted in Zimbabwe. Custom designs, engraving and portrait etching, serving families at home and abroad.',
                 'canonical' => route('memorials'),
                 'ogImage' => url('/images/portfolio/memorial-traditional-cross-1600.webp'),
             ],

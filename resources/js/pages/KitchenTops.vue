@@ -37,7 +37,7 @@ const applications = [
     <PageHero
         eyebrow="Kitchen &amp; interior stonework"
         title="Granite kitchen tops &amp; countertops in Zimbabwe"
-        subtitle="Premium granite kitchen tops, islands and waterfall-edge countertops — measured precisely, fabricated carefully and installed professionally."
+        subtitle="Premium granite kitchen tops, islands and waterfall-edge countertops, measured precisely, fabricated carefully and installed professionally."
         image="/images/portfolio/kitchen-marble-island-1600.webp"
     />
 
@@ -56,10 +56,10 @@ const applications = [
                     </h2>
                     <p>
                         Granite is one of the most durable materials you can put
-                        in a kitchen — heat-resistant, scratch-resistant and
-                        beautiful for decades. We fabricate granite kitchen tops
-                        to your exact measurements, with your choice of edge
-                        profile, cut-outs and finish.
+                        in a kitchen. It is heat-resistant, scratch-resistant
+                        and beautiful for decades. We fabricate granite kitchen
+                        tops to your exact measurements, with your choice of
+                        edge profile, cut-outs and finish.
                     </p>
                     <p>
                         Every project starts with careful measurement and a
@@ -122,7 +122,7 @@ const applications = [
                     </h2>
                     <p class="mt-5 text-base leading-relaxed text-ivory/65">
                         Edge profiles, sink and hob cut-outs, splashbacks and
-                        finishing — all discussed with you before fabrication
+                        finishing are all discussed with you before fabrication
                         begins.
                     </p>
                 </div>

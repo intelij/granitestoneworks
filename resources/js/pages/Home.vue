@@ -98,7 +98,7 @@ const serviceLinks: Record<string, () => string> = {
                 <p
                     class="text-xs font-semibold tracking-[0.28em] text-bronze-300 uppercase"
                 >
-                    Granite &amp; Memorial Stonework — Zimbabwe
+                    Granite &amp; Memorial Stonework in Zimbabwe
                 </p>
                 <h1
                     class="mt-5 font-display text-5xl font-semibold tracking-tight text-balance text-ivory sm:text-6xl lg:text-7xl"
@@ -163,7 +163,7 @@ const serviceLinks: Record<string, () => string> = {
                 >
                     <p>
                         We fabricate and install premium granite kitchen tops,
-                        countertops, islands and custom stone surfaces — and we
+                        countertops, islands and custom stone surfaces, and we
                         craft dignified tombstones and memorials for families
                         across Zimbabwe.
                     </p>
@@ -184,7 +184,7 @@ const serviceLinks: Record<string, () => string> = {
             <SectionHeading
                 eyebrow="What we do"
                 title="Our services"
-                subtitle="From kitchens to lasting memorials — every piece measured, cut and finished with care."
+                subtitle="From kitchens to lasting memorials, every piece is measured, cut and finished with care."
                 align="center"
             />
             <div class="mt-12 grid gap-6 md:grid-cols-3">
@@ -292,7 +292,7 @@ const serviceLinks: Record<string, () => string> = {
                 <SectionHeading
                     eyebrow="Materials"
                     title="The stone collection"
-                    subtitle="Granite and natural stone options for kitchens, bathrooms and memorials. Availability may vary — contact us to confirm."
+                    subtitle="Granite and natural stone options for kitchens, bathrooms and memorials. Availability may vary, so contact us to confirm."
                 />
                 <Link
                     :href="stonesIndex().url"
@@ -339,7 +339,7 @@ const serviceLinks: Record<string, () => string> = {
 
     <ProcessSteps
         :steps="process"
-        subtitle="A clear, straightforward process — the same whether you are in Zimbabwe or overseas."
+        subtitle="A clear, straightforward process, the same whether you are in Zimbabwe or overseas."
     />
 
     <!-- Testimonials -->

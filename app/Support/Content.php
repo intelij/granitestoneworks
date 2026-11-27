@@ -15,7 +15,7 @@ class Content
             [
                 'slug' => 'kitchen-countertops',
                 'name' => 'Kitchen & Interior Stonework',
-                'summary' => 'Granite kitchen tops, islands, waterfall edges, vanities and custom interior surfaces — measured, fabricated and installed with care.',
+                'summary' => 'Granite kitchen tops, islands, waterfall edges, vanities and custom interior surfaces, each measured, fabricated and installed with care.',
                 'items' => [
                     'Granite kitchen countertops and kitchen tops',
                     'Kitchen islands and waterfall-edge countertops',
@@ -29,7 +29,7 @@ class Content
             [
                 'slug' => 'tombstones-memorials',
                 'name' => 'Tombstones & Memorials',
-                'summary' => 'Dignified granite memorials — single and double tombstones, family memorials, grave surrounds, engraving and portrait etching.',
+                'summary' => 'Dignified granite memorials including single and double tombstones, family memorials, grave surrounds, engraving and portrait etching.',
                 'items' => [
                     'Single, double and family tombstones',
                     'Headstones, grave stones and memorial slabs',
@@ -43,7 +43,7 @@ class Content
             [
                 'slug' => 'custom-stonework',
                 'name' => 'Custom Stonework',
-                'summary' => 'Bespoke stone fabrication for homes and businesses — reception counters, feature surfaces and architectural stonework.',
+                'summary' => 'Bespoke stone fabrication for homes and businesses, including reception counters, feature surfaces and architectural stonework.',
                 'items' => [
                     'Reception and bar counters',
                     'Office countertops and boardroom surfaces',
@@ -62,13 +62,13 @@ class Content
     public static function process(): array
     {
         return [
-            ['step' => 'Send us your requirements', 'detail' => 'Share your project details, measurements, plans or photos — by WhatsApp, email or the quote form.'],
+            ['step' => 'Send us your requirements', 'detail' => 'Share your project details, measurements, plans or photos by WhatsApp, email or the quote form.'],
             ['step' => 'Discuss your preferred design', 'detail' => 'We talk through stone choices, edge profiles, designs and finishes together.'],
             ['step' => 'Receive a quotation', 'detail' => 'You get a clear written quotation covering stone, fabrication and installation.'],
             ['step' => 'Approve the design', 'detail' => 'You confirm the final design and details before any cutting begins.'],
             ['step' => 'Fabrication begins', 'detail' => 'After the agreed deposit, your stone is cut, shaped and polished in our workshop.'],
             ['step' => 'Installation is completed', 'detail' => 'Our team installs and finishes the work carefully on site.'],
-            ['step' => 'Receive completion photos', 'detail' => 'We send photographs and video of the finished work — wherever you are in the world.'],
+            ['step' => 'Receive completion photos', 'detail' => 'We send photographs and video of the finished work, wherever you are in the world.'],
         ];
     }
 

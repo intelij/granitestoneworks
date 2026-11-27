@@ -26,7 +26,7 @@ defineProps<{
     <PageHero
         eyebrow="Tombstones &amp; memorials"
         title="Creating a lasting tribute to those who matter most."
-        subtitle="Dignified granite tombstones, headstones and family memorials crafted with care in Zimbabwe — for families at home and abroad."
+        subtitle="Dignified granite tombstones, headstones and family memorials crafted with care in Zimbabwe, for families at home and abroad."
         image="/images/portfolio/memorial-traditional-cross-1600.webp"
     />
 
@@ -45,7 +45,7 @@ defineProps<{
                     <p>
                         Choosing a memorial is a meaningful decision, and often
                         a difficult time. We take the process gently and
-                        carefully — discussing the design with you, preparing
+                        carefully, discussing the design with you, preparing
                         clear quotations, and crafting each piece with the
                         dignity it deserves.
                     </p>
@@ -175,7 +175,7 @@ defineProps<{
     <ProcessSteps
         :steps="process"
         title="A respectful, straightforward process"
-        subtitle="We guide you through each step — in person or remotely."
+        subtitle="We guide you through each step, in person or remotely."
     />
 
     <CtaBand

@@ -15,7 +15,7 @@ class PostController extends Controller
         return Inertia::render('Blog/Index', [
             'seo' => [
                 'title' => 'Guides & Resources | '.config('site.name'),
-                'description' => 'Practical guides on granite kitchen tops, countertops, tombstones and memorials in Zimbabwe — choosing stone, costs, care and ordering from overseas.',
+                'description' => 'Practical guides on granite kitchen tops, countertops, tombstones and memorials in Zimbabwe, covering stone choice, costs, care and ordering from overseas.',
                 'canonical' => route('blog.index'),
             ],
             'jsonLd' => [StructuredData::breadcrumbs([

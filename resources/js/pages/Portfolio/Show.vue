@@ -81,7 +81,7 @@ const details = () =>
                         >
                             <img
                                 :src="img"
-                                :alt="`${project.title} — image ${i + 1}`"
+                                :alt="`${project.title} image ${i + 1}`"
                                 loading="lazy"
                                 class="aspect-[4/3] w-full object-cover"
                             />
@@ -104,7 +104,7 @@ const details = () =>
                         v-if="project.is_inspiration"
                         class="mt-4 rounded-xl border border-bronze-200 bg-bronze-50 px-4 py-3 text-xs leading-relaxed text-bronze-800"
                     >
-                        Design inspiration — this is an example design rather
+                        Design inspiration: this is an example design rather
                         than a completed Granitestoneworks project. Actual stone
                         availability and final appearance may vary.
                     </p>
